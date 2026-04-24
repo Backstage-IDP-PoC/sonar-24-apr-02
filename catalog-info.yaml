@@ -1,0 +1,18 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: sonar-24-apr-02
+  description: Python app that displays time - named sonar-24-apr-02
+  annotations:
+    github.com/project-slug: Backstage-IDP-PoC/sonar-24-apr-02
+    backstage.io/techdocs-ref: dir:.
+    jenkins.io/job-full-name:  Backstage_PoC/sonar-24-apr-02/main
+    argocd/app-name: sonar-24-apr-02
+    argocd/instance-name: main
+    sonarqube.org/project-key: sonar-24-apr-02
+ 
+spec:
+  type: service
+  owner: development
+
+  lifecycle: experimental
